@@ -18,3 +18,5 @@ updates:
       github-actions:
         patterns:
           - "*"
+    cooldown:
+      default-days: 3
